@@ -1,0 +1,161 @@
+{
+  "fonts": [
+    {
+      "id": "silver-y2k",
+      "src": [
+        {
+          "path": "./fonts/silver-y2k-icons.woff",
+          "format": "woff"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal"
+    }
+  ],
+  "iconDefinitions": {
+    "files": {
+      "fontCharacter": "\\E801"
+    },
+    "folder": {
+      "fontCharacter": "\\E801"
+    },
+    "search": {
+      "fontCharacter": "\\E802"
+    },
+    "source-control": {
+      "fontCharacter": "\\E803"
+    },
+    "git-branch": {
+      "fontCharacter": "\\E803"
+    },
+    "debug-alt": {
+      "fontCharacter": "\\E804"
+    },
+    "debug": {
+      "fontCharacter": "\\E804"
+    },
+    "extensions": {
+      "fontCharacter": "\\E805"
+    },
+    "settings-gear": {
+      "fontCharacter": "\\E806"
+    },
+    "gear": {
+      "fontCharacter": "\\E806"
+    },
+    "account": {
+      "fontCharacter": "\\E807"
+    },
+    "remote-explorer": {
+      "fontCharacter": "\\E808"
+    },
+    "beaker": {
+      "fontCharacter": "\\E809"
+    },
+    "lock": {
+      "fontCharacter": "\\E80A"
+    },
+    "key": {
+      "fontCharacter": "\\E80B"
+    },
+    "sparkle": {
+      "fontCharacter": "\\E80C"
+    },
+    "star-full": {
+      "fontCharacter": "\\E80C"
+    },
+    "heart": {
+      "fontCharacter": "\\E80D"
+    },
+    "heart-filled": {
+      "fontCharacter": "\\E80D"
+    },
+    "flame": {
+      "fontCharacter": "\\E80E"
+    },
+    "pin": {
+      "fontCharacter": "\\E80F"
+    },
+    "pinned": {
+      "fontCharacter": "\\E80F"
+    },
+    "edit": {
+      "fontCharacter": "\\E810"
+    },
+    "link": {
+      "fontCharacter": "\\E811"
+    },
+    "symbol-variable": {
+      "fontCharacter": "\\E827"
+    },
+    "symbol-field": {
+      "fontCharacter": "\\E818"
+    },
+    "symbol-property": {
+      "fontCharacter": "\\E822"
+    },
+    "symbol-method": {
+      "fontCharacter": "\\E81E"
+    },
+    "symbol-function": {
+      "fontCharacter": "\\E81B"
+    },
+    "symbol-constructor": {
+      "fontCharacter": "\\E814"
+    },
+    "symbol-constant": {
+      "fontCharacter": "\\E813"
+    },
+    "symbol-enum-member": {
+      "fontCharacter": "\\E816"
+    },
+    "symbol-class": {
+      "fontCharacter": "\\E812"
+    },
+    "symbol-interface": {
+      "fontCharacter": "\\E81C"
+    },
+    "symbol-struct": {
+      "fontCharacter": "\\E824"
+    },
+    "symbol-enum": {
+      "fontCharacter": "\\E815"
+    },
+    "symbol-type-parameter": {
+      "fontCharacter": "\\E826"
+    },
+    "symbol-namespace": {
+      "fontCharacter": "\\E820"
+    },
+    "symbol-module": {
+      "fontCharacter": "\\E828"
+    },
+    "symbol-package": {
+      "fontCharacter": "\\E829"
+    },
+    "symbol-snippet": {
+      "fontCharacter": "\\E823"
+    },
+    "symbol-keyword": {
+      "fontCharacter": "\\E81D"
+    },
+    "symbol-event": {
+      "fontCharacter": "\\E817"
+    },
+    "symbol-operator": {
+      "fontCharacter": "\\E821"
+    },
+    "symbol-text": {
+      "fontCharacter": "\\E825"
+    },
+    "symbol-file": {
+      "fontCharacter": "\\E819"
+    },
+    "symbol-folder": {
+      "fontCharacter": "\\E81A"
+    },
+    "symbol-misc": {
+      "fontCharacter": "\\E81F"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "silver-y2k-product-icons",
+  "displayName": "Silver Y2K Product Icons",
+  "description": "Y2K silver blade icons for the VS Code sidebar, toolbar and autocomplete.",
+  "version": "0.7.1",
+  "publisher": "Bismxrckz",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "productIconThemes": [
+      {
+        "id": "silver-y2k",
+        "label": "Silver Y2K",
+        "path": "./silver-y2k-product-icons.json"
+      }
+    ]
+  },
+  "icon": "logo.png",
+  "keywords": [
+    "y2k",
+    "product icon theme",
+    "icons",
+    "silver",
+    "blackletter",
+    "chrome"
+  ],
+  "galleryBanner": {
+    "color": "#18181c",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Bismvrckz/silver-y2k-vscode-icon"
+  },
+  "homepage": "https://github.com/Bismvrckz/silver-y2k-vscode-icon",
+  "bugs": {
+    "url": "https://github.com/Bismvrckz/silver-y2k-vscode-icon/issues"
+  }
+}
