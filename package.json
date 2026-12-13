@@ -2,7 +2,7 @@
   "name": "silver-y2k-product-icons",
   "displayName": "Silver Y2K Product Icons",
   "description": "Y2K silver blade icons for the VS Code sidebar, toolbar and autocomplete.",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "publisher": "Bismxrckz",
   "license": "MIT",
   "engines": {

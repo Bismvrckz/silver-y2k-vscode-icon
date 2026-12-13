@@ -22,6 +22,9 @@
     "search": {
       "fontCharacter": "\\E802"
     },
+    "search-view-icon": {
+      "fontCharacter": "\\E802"
+    },
     "source-control": {
       "fontCharacter": "\\E803"
     },
